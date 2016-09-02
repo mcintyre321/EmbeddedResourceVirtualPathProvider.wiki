@@ -1,3 +1,4 @@
+Add this to your project
 ```
 
  public class MyCustomRazorHostFactory : WebRazorHostFactory
